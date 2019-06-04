@@ -12,5 +12,4 @@ Welcome to the Cenit IO wiki!
 - [[ Tenants and Users ]]
 - [[ Authorizations ]]
 - [[ Collections ]]
-- [[  ]]
 
